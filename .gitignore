@@ -1,4 +1,6 @@
 .DS_Store
 outputs/
+*.zip
+*.zip.sha256
 *.xcuserstate
 DerivedData/
