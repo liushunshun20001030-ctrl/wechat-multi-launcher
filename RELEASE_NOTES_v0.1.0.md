@@ -9,8 +9,11 @@
 
 ## 下载
 
+- 仓库内已提供预编译 App：`outputs/微信多开启动器.app`
 - `微信多开启动器-macOS-arm64.zip`
 - `微信多开启动器-macOS-arm64.zip.sha256`
+
+普通用户无需安装 Xcode Command Line Tools，直接使用预编译 App 即可。
 
 ## 使用要求
 

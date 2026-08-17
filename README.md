@@ -4,14 +4,26 @@
 
 本项目与腾讯、微信无关，不修改微信通信协议，也不保证微信版本升级后仍然支持多开。请确认你的使用方式符合微信用户协议和当地法律法规。
 
+## 普通用户使用
+
+普通用户不需要安装 Xcode、Swift 或 Xcode Command Line Tools。直接下载仓库中的：
+
+```text
+outputs/微信多开启动器.app
+```
+
+首次打开如果 macOS 提示无法验证开发者，请右键 App，选择“打开”。
+
 ## 系统要求
 
 - macOS 13 或更高版本
 - Apple Silicon（当前构建脚本默认生成 arm64 程序）
 - 已安装官方微信 App
-- Xcode Command Line Tools（提供 `swiftc`）
+- 已安装官方微信 App
 
-## 构建
+只有需要从源码重新构建时，才需要安装 Xcode Command Line Tools。
+
+## 从源码构建（开发者可选）
 
 在项目根目录执行：
 
